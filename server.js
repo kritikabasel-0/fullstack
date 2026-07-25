@@ -112,7 +112,7 @@ const professional = require("./model/professional");
 //promise
 //mongoose sanga connect garera connect gareko
 mongoose
-  .connect(process.env.MONGO_URL)
+  .connect(process.env.MONGO_URI)
   .then(() => console.log("Connected to MongoDB")) //conection sucess vayo vani chalxa
   .catch((error) => console.error("MongoDB connection error:", error)); //natra yo chalxa
 console.log("Secret Loaded: " + process.env.JWT_SECRET);
